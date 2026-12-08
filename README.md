@@ -74,6 +74,7 @@ Install any of these using `./shill.sh install <name>`.
 | `chisel` | A fast TCP/UDP tunnel over HTTP |
 | `cloudflared` | Cloudflare Tunnel client (expose local services) |
 | `ttyd` | Share your terminal over the web |
+| `zapper` | Hide process command-line args & env from `ps` (ptrace) |
 
 ### 🧪 Experimental
 | Name | Description |

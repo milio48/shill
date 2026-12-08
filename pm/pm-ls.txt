@@ -37,3 +37,4 @@ zellij:Terminal workspace with batteries included
 micro:A modern and intuitive terminal-based text editor
 sqlite3:Static SQLite3 command-line interface
 alpine-openbox:Lightweight Openbox desktop inside proot-alpine (VNC + noVNC browser)
+zapper:Hide process command-line args & env from ps (ptrace)

@@ -82,6 +82,7 @@ Install any of these using `./shill.sh install <name>`.
 | `proot-ubuntu` | Lightweight Ubuntu 24.04 (via PRoot, cwd-preserving) |
 | `proot-alpine` | Ultra-lightweight Alpine Linux (via PRoot, cwd-preserving) |
 | `alpine-openbox` | Lightweight Openbox desktop inside proot-alpine (VNC + noVNC browser) |
+| `doki` | Rootless Docker & Podman compatible container engine (`doki`, `dokid`, `doki-compose`) |
 
 ## 🏗️ Built-in Commands
 
